@@ -1,0 +1,523 @@
+{
+ "domain": "ffhq",
+ "meas_seed": 11301,
+ "batch": 16,
+ "images": {
+  "ids": [
+   60703,
+   60952,
+   61039,
+   61092,
+   61105,
+   61229,
+   61477,
+   61490,
+   61789,
+   61871,
+   62063,
+   62112,
+   62167,
+   62174,
+   62250,
+   62413,
+   62833,
+   62842,
+   63107,
+   63109,
+   63113,
+   63375,
+   63458,
+   63648,
+   63763,
+   63786,
+   64239,
+   64250,
+   64271,
+   64294,
+   64302,
+   64303,
+   64608,
+   64707,
+   64894,
+   65048,
+   65335,
+   65607,
+   65609,
+   65641,
+   65671,
+   66143,
+   66165,
+   66329,
+   66360,
+   66833,
+   66932,
+   67038,
+   67188,
+   67238,
+   67318,
+   67419,
+   67469,
+   67567,
+   67633,
+   67705,
+   67885,
+   68057,
+   68127,
+   68452,
+   68635,
+   68812,
+   68818,
+   68833
+  ],
+  "rows": [
+   60703,
+   60952,
+   61039,
+   61092,
+   61105,
+   61229,
+   61477,
+   61490,
+   61789,
+   61871,
+   62063,
+   62112,
+   62167,
+   62174,
+   62250,
+   62413,
+   62833,
+   62842,
+   63107,
+   63109,
+   63113,
+   63375,
+   63458,
+   63648,
+   63763,
+   63786,
+   64239,
+   64250,
+   64271,
+   64294,
+   64302,
+   64303,
+   64608,
+   64707,
+   64894,
+   65048,
+   65335,
+   65607,
+   65609,
+   65641,
+   65671,
+   66143,
+   66165,
+   66329,
+   66360,
+   66833,
+   66932,
+   67038,
+   67188,
+   67238,
+   67318,
+   67419,
+   67469,
+   67567,
+   67633,
+   67705,
+   67885,
+   68057,
+   68127,
+   68452,
+   68635,
+   68812,
+   68818,
+   68833
+  ],
+  "array": "ffhq256_uint8.npy (scripts/prepare_ffhq.py, row = FFHQ image number)"
+ },
+ "configs": [
+  {
+   "name": "motion_m59i056_s930000584_sy0.0133",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m59i056_s930000584_sy0.0133",
+    "kind": "linear",
+    "sigma_y": 0.013287,
+    "operator": {
+     "type": "motion",
+     "size": 59,
+     "intensity": 0.5625,
+     "seed": 930000584,
+     "label": "motion59"
+    }
+   }
+  },
+  {
+   "name": "motion_m57i059_s930000492_sy0.0104",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m57i059_s930000492_sy0.0104",
+    "kind": "linear",
+    "sigma_y": 0.010428,
+    "operator": {
+     "type": "motion",
+     "size": 57,
+     "intensity": 0.5866,
+     "seed": 930000492,
+     "label": "motion57"
+    }
+   }
+  },
+  {
+   "name": "motion_m67i059_s930000905_sy0.0917",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m67i059_s930000905_sy0.0917",
+    "kind": "linear",
+    "sigma_y": 0.09169,
+    "operator": {
+     "type": "motion",
+     "size": 67,
+     "intensity": 0.5903,
+     "seed": 930000905,
+     "label": "motion67"
+    }
+   }
+  },
+  {
+   "name": "motion_m79i059_s930000569_sy0.0272",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m79i059_s930000569_sy0.0272",
+    "kind": "linear",
+    "sigma_y": 0.027197,
+    "operator": {
+     "type": "motion",
+     "size": 79,
+     "intensity": 0.5873,
+     "seed": 930000569,
+     "label": "motion79"
+    }
+   }
+  },
+  {
+   "name": "motion_m67i075_s930000416_sy0.0191",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m67i075_s930000416_sy0.0191",
+    "kind": "linear",
+    "sigma_y": 0.019145,
+    "operator": {
+     "type": "motion",
+     "size": 67,
+     "intensity": 0.7492,
+     "seed": 930000416,
+     "label": "motion67"
+    }
+   }
+  },
+  {
+   "name": "motion_m45i072_s930000712_sy0.0539",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m45i072_s930000712_sy0.0539",
+    "kind": "linear",
+    "sigma_y": 0.053877,
+    "operator": {
+     "type": "motion",
+     "size": 45,
+     "intensity": 0.7193,
+     "seed": 930000712,
+     "label": "motion45"
+    }
+   }
+  },
+  {
+   "name": "motion_m89i047_s930000038_sy0.0178",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m89i047_s930000038_sy0.0178",
+    "kind": "linear",
+    "sigma_y": 0.017775,
+    "operator": {
+     "type": "motion",
+     "size": 89,
+     "intensity": 0.4674,
+     "seed": 930000038,
+     "label": "motion89"
+    }
+   }
+  },
+  {
+   "name": "motion_m77i056_s930000995_sy0.0180",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m77i056_s930000995_sy0.0180",
+    "kind": "linear",
+    "sigma_y": 0.017959,
+    "operator": {
+     "type": "motion",
+     "size": 77,
+     "intensity": 0.5619,
+     "seed": 930000995,
+     "label": "motion77"
+    }
+   }
+  },
+  {
+   "name": "motion_m75i048_s930000740_sy0.0165",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m75i048_s930000740_sy0.0165",
+    "kind": "linear",
+    "sigma_y": 0.016535,
+    "operator": {
+     "type": "motion",
+     "size": 75,
+     "intensity": 0.4806,
+     "seed": 930000740,
+     "label": "motion75"
+    }
+   }
+  },
+  {
+   "name": "motion_m89i061_s930000126_sy0.0637",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m89i061_s930000126_sy0.0637",
+    "kind": "linear",
+    "sigma_y": 0.063667,
+    "operator": {
+     "type": "motion",
+     "size": 89,
+     "intensity": 0.6062,
+     "seed": 930000126,
+     "label": "motion89"
+    }
+   }
+  },
+  {
+   "name": "motion_m91i029_s930000368_sy0.0724",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m91i029_s930000368_sy0.0724",
+    "kind": "linear",
+    "sigma_y": 0.072391,
+    "operator": {
+     "type": "motion",
+     "size": 91,
+     "intensity": 0.2895,
+     "seed": 930000368,
+     "label": "motion91"
+    }
+   }
+  },
+  {
+   "name": "motion_m65i059_s930000448_sy0.0769",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m65i059_s930000448_sy0.0769",
+    "kind": "linear",
+    "sigma_y": 0.076919,
+    "operator": {
+     "type": "motion",
+     "size": 65,
+     "intensity": 0.5908,
+     "seed": 930000448,
+     "label": "motion65"
+    }
+   }
+  },
+  {
+   "name": "motion_m51i062_s930000397_sy0.0487",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m51i062_s930000397_sy0.0487",
+    "kind": "linear",
+    "sigma_y": 0.048693,
+    "operator": {
+     "type": "motion",
+     "size": 51,
+     "intensity": 0.6207,
+     "seed": 930000397,
+     "label": "motion51"
+    }
+   }
+  },
+  {
+   "name": "motion_m83i035_s930000081_sy0.0203",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m83i035_s930000081_sy0.0203",
+    "kind": "linear",
+    "sigma_y": 0.020265,
+    "operator": {
+     "type": "motion",
+     "size": 83,
+     "intensity": 0.3493,
+     "seed": 930000081,
+     "label": "motion83"
+    }
+   }
+  },
+  {
+   "name": "motion_m61i050_s353_sy0.0200",
+   "family": "motion",
+   "group": "motion_s353",
+   "cfg": {
+    "name": "motion_m61i050_s353_sy0.0200",
+    "kind": "linear",
+    "sigma_y": 0.02,
+    "operator": {
+     "type": "motion",
+     "size": 61,
+     "intensity": 0.5,
+     "seed": 353,
+     "label": "motion61"
+    }
+   }
+  },
+  {
+   "name": "motion_m61i050_s353_sy0.1500",
+   "family": "motion",
+   "group": "motion_s353",
+   "cfg": {
+    "name": "motion_m61i050_s353_sy0.1500",
+    "kind": "linear",
+    "sigma_y": 0.15,
+    "operator": {
+     "type": "motion",
+     "size": 61,
+     "intensity": 0.5,
+     "seed": 353,
+     "label": "motion61"
+    }
+   }
+  },
+  {
+   "name": "random95",
+   "family": "inpaint_random",
+   "group": "random95",
+   "cfg": {
+    "name": "random95",
+    "kind": "noisy_mask_iid",
+    "family": "inpaint_random",
+    "missing_frac": [
+     0.95,
+     0.95
+    ],
+    "mask_seed": 11660,
+    "sigma_y": 0.05
+   }
+  },
+  {
+   "name": "box192",
+   "family": "inpaint_box",
+   "group": "box192",
+   "cfg": {
+    "name": "box192",
+    "kind": "noisy_mask_iid",
+    "family": "inpaint_box",
+    "side": [
+     192,
+     192
+    ],
+    "mask_seed": 11670,
+    "sigma_y": 0.05
+   }
+  },
+  {
+   "name": "gauss_k91_s7_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s7_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 7.0
+    }
+   }
+  },
+  {
+   "name": "gauss_k91_s8_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s8_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 8.0
+    }
+   }
+  },
+  {
+   "name": "gauss_k91_s10_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s10_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 10.0
+    }
+   }
+  },
+  {
+   "name": "sr16_sy0.0100",
+   "family": "sr",
+   "group": "sr16",
+   "cfg": {
+    "name": "sr16_sy0.0100",
+    "kind": "sr",
+    "sigma_y": 0.01,
+    "operator": {
+     "type": "resizer",
+     "scale": 0.0625,
+     "kernel": "cubic",
+     "antialiasing": true
+    }
+   }
+  },
+  {
+   "name": "sr16_sy0.0500",
+   "family": "sr",
+   "group": "sr16",
+   "cfg": {
+    "name": "sr16_sy0.0500",
+    "kind": "sr",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "resizer",
+     "scale": 0.0625,
+     "kernel": "cubic",
+     "antialiasing": true
+    }
+   }
+  }
+ ]
+}

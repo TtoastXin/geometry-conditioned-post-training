@@ -1,0 +1,589 @@
+{
+ "domain": "imagenet",
+ "meas_seed": 11302,
+ "batch": 16,
+ "images": {
+  "ids": [
+   252,
+   1856,
+   2592,
+   4789,
+   5839,
+   6093,
+   8252,
+   8983,
+   9104,
+   9191,
+   9762,
+   10266,
+   12823,
+   13517,
+   14506,
+   15579,
+   18909,
+   19051,
+   19202,
+   19742,
+   20877,
+   21610,
+   23879,
+   24258,
+   24504,
+   24526,
+   25461,
+   25598,
+   26711,
+   28470,
+   28691,
+   29030,
+   29493,
+   30292,
+   30788,
+   31001,
+   31445,
+   31448,
+   31494,
+   32857,
+   33362,
+   34420,
+   35051,
+   35757,
+   36090,
+   37704,
+   39247,
+   39949,
+   40365,
+   40892,
+   41061,
+   42003,
+   42759,
+   44433,
+   45194,
+   45657,
+   46354,
+   46858,
+   47025,
+   47278,
+   47467,
+   48011,
+   49289,
+   49621
+  ],
+  "rows": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "files": [
+   "ILSVRC2012_val_00000252.JPEG",
+   "ILSVRC2012_val_00001856.JPEG",
+   "ILSVRC2012_val_00002592.JPEG",
+   "ILSVRC2012_val_00004789.JPEG",
+   "ILSVRC2012_val_00005839.JPEG",
+   "ILSVRC2012_val_00006093.JPEG",
+   "ILSVRC2012_val_00008252.JPEG",
+   "ILSVRC2012_val_00008983.JPEG",
+   "ILSVRC2012_val_00009104.JPEG",
+   "ILSVRC2012_val_00009191.JPEG",
+   "ILSVRC2012_val_00009762.JPEG",
+   "ILSVRC2012_val_00010266.JPEG",
+   "ILSVRC2012_val_00012823.JPEG",
+   "ILSVRC2012_val_00013517.JPEG",
+   "ILSVRC2012_val_00014506.JPEG",
+   "ILSVRC2012_val_00015579.JPEG",
+   "ILSVRC2012_val_00018909.JPEG",
+   "ILSVRC2012_val_00019051.JPEG",
+   "ILSVRC2012_val_00019202.JPEG",
+   "ILSVRC2012_val_00019742.JPEG",
+   "ILSVRC2012_val_00020877.JPEG",
+   "ILSVRC2012_val_00021610.JPEG",
+   "ILSVRC2012_val_00023879.JPEG",
+   "ILSVRC2012_val_00024258.JPEG",
+   "ILSVRC2012_val_00024504.JPEG",
+   "ILSVRC2012_val_00024526.JPEG",
+   "ILSVRC2012_val_00025461.JPEG",
+   "ILSVRC2012_val_00025598.JPEG",
+   "ILSVRC2012_val_00026711.JPEG",
+   "ILSVRC2012_val_00028470.JPEG",
+   "ILSVRC2012_val_00028691.JPEG",
+   "ILSVRC2012_val_00029030.JPEG",
+   "ILSVRC2012_val_00029493.JPEG",
+   "ILSVRC2012_val_00030292.JPEG",
+   "ILSVRC2012_val_00030788.JPEG",
+   "ILSVRC2012_val_00031001.JPEG",
+   "ILSVRC2012_val_00031445.JPEG",
+   "ILSVRC2012_val_00031448.JPEG",
+   "ILSVRC2012_val_00031494.JPEG",
+   "ILSVRC2012_val_00032857.JPEG",
+   "ILSVRC2012_val_00033362.JPEG",
+   "ILSVRC2012_val_00034420.JPEG",
+   "ILSVRC2012_val_00035051.JPEG",
+   "ILSVRC2012_val_00035757.JPEG",
+   "ILSVRC2012_val_00036090.JPEG",
+   "ILSVRC2012_val_00037704.JPEG",
+   "ILSVRC2012_val_00039247.JPEG",
+   "ILSVRC2012_val_00039949.JPEG",
+   "ILSVRC2012_val_00040365.JPEG",
+   "ILSVRC2012_val_00040892.JPEG",
+   "ILSVRC2012_val_00041061.JPEG",
+   "ILSVRC2012_val_00042003.JPEG",
+   "ILSVRC2012_val_00042759.JPEG",
+   "ILSVRC2012_val_00044433.JPEG",
+   "ILSVRC2012_val_00045194.JPEG",
+   "ILSVRC2012_val_00045657.JPEG",
+   "ILSVRC2012_val_00046354.JPEG",
+   "ILSVRC2012_val_00046858.JPEG",
+   "ILSVRC2012_val_00047025.JPEG",
+   "ILSVRC2012_val_00047278.JPEG",
+   "ILSVRC2012_val_00047467.JPEG",
+   "ILSVRC2012_val_00048011.JPEG",
+   "ILSVRC2012_val_00049289.JPEG",
+   "ILSVRC2012_val_00049621.JPEG"
+  ],
+  "array": "imagenet256_test_uint8.npy (scripts/prepare_imagenet.py benchmark)"
+ },
+ "configs": [
+  {
+   "name": "motion_m59i056_s930000584_sy0.0133",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m59i056_s930000584_sy0.0133",
+    "kind": "linear",
+    "sigma_y": 0.013287,
+    "operator": {
+     "type": "motion",
+     "size": 59,
+     "intensity": 0.5625,
+     "seed": 930000584,
+     "label": "motion59"
+    }
+   }
+  },
+  {
+   "name": "motion_m57i059_s930000492_sy0.0104",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m57i059_s930000492_sy0.0104",
+    "kind": "linear",
+    "sigma_y": 0.010428,
+    "operator": {
+     "type": "motion",
+     "size": 57,
+     "intensity": 0.5866,
+     "seed": 930000492,
+     "label": "motion57"
+    }
+   }
+  },
+  {
+   "name": "motion_m67i059_s930000905_sy0.0917",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m67i059_s930000905_sy0.0917",
+    "kind": "linear",
+    "sigma_y": 0.09169,
+    "operator": {
+     "type": "motion",
+     "size": 67,
+     "intensity": 0.5903,
+     "seed": 930000905,
+     "label": "motion67"
+    }
+   }
+  },
+  {
+   "name": "motion_m79i059_s930000569_sy0.0272",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m79i059_s930000569_sy0.0272",
+    "kind": "linear",
+    "sigma_y": 0.027197,
+    "operator": {
+     "type": "motion",
+     "size": 79,
+     "intensity": 0.5873,
+     "seed": 930000569,
+     "label": "motion79"
+    }
+   }
+  },
+  {
+   "name": "motion_m67i075_s930000416_sy0.0191",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m67i075_s930000416_sy0.0191",
+    "kind": "linear",
+    "sigma_y": 0.019145,
+    "operator": {
+     "type": "motion",
+     "size": 67,
+     "intensity": 0.7492,
+     "seed": 930000416,
+     "label": "motion67"
+    }
+   }
+  },
+  {
+   "name": "motion_m45i072_s930000712_sy0.0539",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m45i072_s930000712_sy0.0539",
+    "kind": "linear",
+    "sigma_y": 0.053877,
+    "operator": {
+     "type": "motion",
+     "size": 45,
+     "intensity": 0.7193,
+     "seed": 930000712,
+     "label": "motion45"
+    }
+   }
+  },
+  {
+   "name": "motion_m89i047_s930000038_sy0.0178",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m89i047_s930000038_sy0.0178",
+    "kind": "linear",
+    "sigma_y": 0.017775,
+    "operator": {
+     "type": "motion",
+     "size": 89,
+     "intensity": 0.4674,
+     "seed": 930000038,
+     "label": "motion89"
+    }
+   }
+  },
+  {
+   "name": "motion_m77i056_s930000995_sy0.0180",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m77i056_s930000995_sy0.0180",
+    "kind": "linear",
+    "sigma_y": 0.017959,
+    "operator": {
+     "type": "motion",
+     "size": 77,
+     "intensity": 0.5619,
+     "seed": 930000995,
+     "label": "motion77"
+    }
+   }
+  },
+  {
+   "name": "motion_m75i048_s930000740_sy0.0165",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m75i048_s930000740_sy0.0165",
+    "kind": "linear",
+    "sigma_y": 0.016535,
+    "operator": {
+     "type": "motion",
+     "size": 75,
+     "intensity": 0.4806,
+     "seed": 930000740,
+     "label": "motion75"
+    }
+   }
+  },
+  {
+   "name": "motion_m89i061_s930000126_sy0.0637",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m89i061_s930000126_sy0.0637",
+    "kind": "linear",
+    "sigma_y": 0.063667,
+    "operator": {
+     "type": "motion",
+     "size": 89,
+     "intensity": 0.6062,
+     "seed": 930000126,
+     "label": "motion89"
+    }
+   }
+  },
+  {
+   "name": "motion_m91i029_s930000368_sy0.0724",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m91i029_s930000368_sy0.0724",
+    "kind": "linear",
+    "sigma_y": 0.072391,
+    "operator": {
+     "type": "motion",
+     "size": 91,
+     "intensity": 0.2895,
+     "seed": 930000368,
+     "label": "motion91"
+    }
+   }
+  },
+  {
+   "name": "motion_m65i059_s930000448_sy0.0769",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m65i059_s930000448_sy0.0769",
+    "kind": "linear",
+    "sigma_y": 0.076919,
+    "operator": {
+     "type": "motion",
+     "size": 65,
+     "intensity": 0.5908,
+     "seed": 930000448,
+     "label": "motion65"
+    }
+   }
+  },
+  {
+   "name": "motion_m51i062_s930000397_sy0.0487",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m51i062_s930000397_sy0.0487",
+    "kind": "linear",
+    "sigma_y": 0.048693,
+    "operator": {
+     "type": "motion",
+     "size": 51,
+     "intensity": 0.6207,
+     "seed": 930000397,
+     "label": "motion51"
+    }
+   }
+  },
+  {
+   "name": "motion_m83i035_s930000081_sy0.0203",
+   "family": "motion",
+   "group": "weak_freq_motion",
+   "cfg": {
+    "name": "motion_m83i035_s930000081_sy0.0203",
+    "kind": "linear",
+    "sigma_y": 0.020265,
+    "operator": {
+     "type": "motion",
+     "size": 83,
+     "intensity": 0.3493,
+     "seed": 930000081,
+     "label": "motion83"
+    }
+   }
+  },
+  {
+   "name": "motion_m61i050_s353_sy0.0200",
+   "family": "motion",
+   "group": "motion_s353",
+   "cfg": {
+    "name": "motion_m61i050_s353_sy0.0200",
+    "kind": "linear",
+    "sigma_y": 0.02,
+    "operator": {
+     "type": "motion",
+     "size": 61,
+     "intensity": 0.5,
+     "seed": 353,
+     "label": "motion61"
+    }
+   }
+  },
+  {
+   "name": "motion_m61i050_s353_sy0.1500",
+   "family": "motion",
+   "group": "motion_s353",
+   "cfg": {
+    "name": "motion_m61i050_s353_sy0.1500",
+    "kind": "linear",
+    "sigma_y": 0.15,
+    "operator": {
+     "type": "motion",
+     "size": 61,
+     "intensity": 0.5,
+     "seed": 353,
+     "label": "motion61"
+    }
+   }
+  },
+  {
+   "name": "random95",
+   "family": "inpaint_random",
+   "group": "random95",
+   "cfg": {
+    "name": "random95",
+    "kind": "noisy_mask_iid",
+    "family": "inpaint_random",
+    "missing_frac": [
+     0.95,
+     0.95
+    ],
+    "mask_seed": 11660,
+    "sigma_y": 0.05
+   }
+  },
+  {
+   "name": "box192",
+   "family": "inpaint_box",
+   "group": "box192",
+   "cfg": {
+    "name": "box192",
+    "kind": "noisy_mask_iid",
+    "family": "inpaint_box",
+    "side": [
+     192,
+     192
+    ],
+    "mask_seed": 11670,
+    "sigma_y": 0.05
+   }
+  },
+  {
+   "name": "gauss_k91_s7_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s7_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 7.0
+    }
+   }
+  },
+  {
+   "name": "gauss_k91_s8_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s8_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 8.0
+    }
+   }
+  },
+  {
+   "name": "gauss_k91_s10_sy005",
+   "family": "gauss",
+   "group": "gauss91",
+   "cfg": {
+    "name": "gauss_k91_s10_sy005",
+    "kind": "linear",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "gaussian",
+     "size": 91,
+     "std": 10.0
+    }
+   }
+  },
+  {
+   "name": "sr16_sy0.0100",
+   "family": "sr",
+   "group": "sr16",
+   "cfg": {
+    "name": "sr16_sy0.0100",
+    "kind": "sr",
+    "sigma_y": 0.01,
+    "operator": {
+     "type": "resizer",
+     "scale": 0.0625,
+     "kernel": "cubic",
+     "antialiasing": true
+    }
+   }
+  },
+  {
+   "name": "sr16_sy0.0500",
+   "family": "sr",
+   "group": "sr16",
+   "cfg": {
+    "name": "sr16_sy0.0500",
+    "kind": "sr",
+    "sigma_y": 0.05,
+    "operator": {
+     "type": "resizer",
+     "scale": 0.0625,
+     "kernel": "cubic",
+     "antialiasing": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+ADM UNet
+
+Source: openai/guided-diffusion (https://github.com/openai/guided-diffusion), MIT License, Copyright (c) 2021 OpenAI.
+The license text is in LICENSE in this directory.
+
+These files were taken from the copy in DAPS (https://github.com/zhangbingliang2019/DAPS, MIT License),
+model/ddpm/{unet,nn,fp16_util}.py, as cloned from the fork https://github.com/daniraco/daps at commit
+1e319581754ec9689f20d717d56313f65f1a7409.
+
+Changes relative to that copy:
+- unet.py: create_model() and the classes after UNetModel removed; AttentionBlock gained the attribute
+  attn_checkpoint (default True, which is the upstream behaviour) so that training can disable gradient
+  checkpointing of attention under autocast.
+- nn.py, fp16_util.py: unchanged apart from the header comment.
+- __init__.py: written for this repository (architecture tables of the two pretrained checkpoints and a strict loader).
